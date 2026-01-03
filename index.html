@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAITO4KA</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="./styles/style.css">
+    <link rel="icon" type="image/png" href="./assets/images/icon.jpg">
+</head>
+<body data-theme="dark">
+    <!-- Dot Grid Background -->
+    <div class="dot-grid"></div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="nav-container">
+            <nav class="nav">
+                <button class="nav-button rainbow" id="menuButton">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <div class="logo">SAITO4KA</div>
+                <button class="nav-button rainbow" onclick="window.open('https://t.me/SS4KA')">
+                    <i class="fab fa-telegram"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Slide-out Menu -->
+    <div class="slide-menu" id="slideMenu">
+        <div class="menu-header">
+            <div class="menu-title">Menu</div>
+            <button class="close-menu" id="closeMenu">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+
+        <div class="menu-section">
+            <div class="section-title">Navigation</div>
+            <div class="menu-items">
+                <a href="#hero" class="menu-item" data-section="hero">
+                    <i class="fas fa-home"></i> Main
+                </a>
+                <a href="#about" class="menu-item" data-section="about">
+                    <i class="fas fa-user"></i> About
+                </a>
+                <a href="#languages" class="menu-item" data-section="languages">
+                    <i class="fas fa-code"></i> Languages
+                </a>
+                <a href="#portfolio" class="menu-item" data-section="portfolio">
+                    <i class="fas fa-briefcase"></i> Portfolio
+                </a>
+                <a href="#pc-specs" class="menu-item" data-section="pc-specs">
+                    <i class="fas fa-desktop"></i> PC Specs
+                </a>
+                <a href="#contact" class="menu-item" data-section="contact">
+                    <i class="fas fa-envelope"></i> Contact
+                </a>
+            </div>
+        </div>
+
+        <div class="menu-section">
+            <div class="section-title">Quick Actions</div>
+            <div class="menu-items">
+                <button class="menu-item" id="toggleThemeBtn">
+                    <i class="fas fa-palette"></i> Toggle Theme
+                </button>
+                <button class="menu-item" onclick="window.open('https://t.me/MSAPR3')">
+                    <i class="fab fa-telegram"></i> Telegram
+                </button>
+                <button class="menu-item" onclick="window.open(https://github.com/SaitoDK')">
+                    <i class="fab fa-github"></i> GitHub
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Theme Toggle -->
+    <div class="theme-toggle" id="themeToggle">
+        <i class="fas fa-moon"></i>
+    </div>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="section hero">
+            <div class="hero-content">
+                <h1 class="animate">DESIGNER<br>DEVELOPER</h1>
+                <div class="hero-subtitle animate delay-1">CODE • DESIGN </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section about">
+            <div class="content-wrapper">
+                <h2 class="section-title animate">ABOUT ME</h2>
+                <p class="about-text animate delay-1">
+                    Я начинающий веб разработчик и дизайнер. Занимаюсь вайб кодингом и работой над интересными проектами.<br>
+                    I am a novice web developer and designer. I do vibe coding and work on interesting projects.
+                </p>
+                <p class="about-text animate delay-2">
+                  Здесь я собрал некоторую информацию о себе что бы вы могли познакомиться со мной и моей деятельностью<br>
+                  Here I have collected some information about myself so that you can get to know me and my activities.
+                </p>
+                <p class="about-text animate delay-3">
+                   Если вы не разработчик,а обычный человек,то вы можете позвать меня поиграть в популярные игры(CS2,PUGBG,RUST и т.д.) или просто пообщаться .<br>
+                    If you are not a developer, but an ordinary person, then you can invite me to play popular games (CS2, PUGBG, RUST, etc.) or just chat.
+                    
+                </p>
+            </div>
+        </section>
+
+        <!-- Languages Section -->
+        <section id="languages" class="section languages">
+            <div class="content-wrapper">
+                <h2 class="section-title animate">TECH STACK</h2>
+                <div class="languages-grid">
+                    <div class="language-item animate">
+                        <div class="language-icon"><i class="fab fa-js-square"></i></div>
+                        <div class="language-name">JavaScript</div>
+                        <div class="language-level">elementary</div>
+                    </div>
+                    <div class="language-item animate delay-1">
+                        <div class="language-icon"><i class="fab fa-python"></i></div>
+                        <div class="language-name">Python</div>
+                        <div class="language-level">elementary</div>
+                    </div>
+                    <div class="language-item animate delay-2">
+                        <div class="language-icon"><i class="fab fa-react"></i></div>
+                        <div class="language-name">React</div>
+                        <div class="language-level">elementary</div>
+                    </div>
+                    <div class="language-item animate delay-3">
+                        <div class="language-icon"><i class="fab fa-node-js"></i></div>
+                        <div class="language-name">Node.js</div>
+                        <div class="language-level">elementary</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Section -->
+        <section id="portfolio" class="section portfolio">
+            <div class="content-wrapper">
+                <h2 class="section-title animate">PORTFOLIO</h2>
+                <div class="portfolio-grid">
+                    <div class="portfolio-item animate">
+                        <div class="portfolio-image">
+                            
+                        </div>
+                        <div class="portfolio-info">
+                            <div class="portfolio-title">Nothing</div>
+                            <div class="portfolio-description">---------------</div>
+                        </div>
+                    </div>
+                    <div class="portfolio-item animate delay-1">
+                        <div class="portfolio-image">
+                            
+                        </div>
+                        <div class="portfolio-info">
+                            <div class="portfolio-title">Nothing</div>
+                            <div class="portfolio-description">---------------</div>
+                        </div>
+                    </div>
+                    <div class="portfolio-item animate delay-2">
+                        <div class="portfolio-image">
+                            
+                        </div>
+                        <div class="portfolio-info">
+                            <div class="portfolio-title">Nothing</div>
+                            <div class="portfolio-description">---------------</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PC Specs Section -->
+        <section id="pc-specs" class="section pc-specs">
+            <div class="content-wrapper">
+                <h2 class="section-title animate">MY RIG</h2>
+                <div class="specs-grid">
+                    <div class="spec-item animate">
+                        <div class="spec-category">PROCESSOR</div>
+                        <div class="spec-value">AMD Ryzen 5 7500F</div>
+                    </div>
+                    <div class="spec-item animate delay-1">
+                        <div class="spec-category">GRAPHICS CARD</div>
+                        <div class="spec-value">NVIDIA RTX 4060 </div>
+                    </div>
+                    <div class="spec-item animate delay-2">
+                        <div class="spec-category">MEMORY</div>
+                        <div class="spec-value">32GB DDR5 6000MHz</div>
+                    </div>
+                    <div class="spec-item animate delay-3">
+                        <div class="spec-category">STORAGE</div>
+                        <div class="spec-value">512GB m2 SSD</div>
+                    </div>
+                    <div class="spec-item animate">
+                        <div class="spec-category">MOTHERBOARD</div>
+                        <div class="spec-value">Maxsun MS - eSport B650M wifi</div>
+                    </div>
+                    <div class="spec-item animate delay-1">
+                        <div class="spec-category">POWER SUPPLY</div>
+                        <div class="spec-value">1STPlayer ngdp White 850W 80+ Gold</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+       <section id="contact" class="section contact">
+    <div class="content-wrapper">
+        <h2 class="section-title animate">GET IN TOUCH</h2>
+        <div class="contact-info">
+            <div class="contact-item animate" data-copy="mihalevseien@gmail.com">
+                <div class="contact-left">
+                    <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                    <div>
+                        <div class="contact-label">Email</div>
+                        <div class="contact-value">mihalevseien@gmail.com</div>
+                    </div>
+                </div>
+                <div class="contact-buttons">
+                    <button class="contact-action-btn" onclick="window.open('mailto:mihalevseien@gmail.com')" title="Send email">
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                    <button class="copy-btn" title="Copy to clipboard">
+                        <i class="fas fa-copy"></i>
+                    </button>
+                </div>
+            </div>
+            <div class="contact-item animate delay-1" data-copy="@MSAPR3">
+                <div class="contact-left">
+                    <div class="contact-icon"><i class="fab fa-telegram"></i></div>
+                    <div>
+                        <div class="contact-label">Telegram</div>
+                        <div class="contact-value">@MSAPR3</div>
+                    </div>
+                </div>
+                <div class="contact-buttons">
+                    <button class="contact-action-btn" onclick="window.open('https://t.me/MSAPR3')" title="Open Telegram">
+                        <i class="fas fa-external-link-alt"></i>
+                    </button>
+                    <button class="copy-btn" title="Copy to clipboard">
+                        <i class="fas fa-copy"></i>
+                    </button>
+                </div>
+            </div>
+            <div class="contact-item animate delay-2" data-copy="https://vk.com/msapr3">
+                <div class="contact-left">
+                    <div class="contact-icon"><i class="fab fa-vk"></i></div>
+                    <div>
+                        <div class="contact-label">VK</div>
+                        <div class="contact-value">msapr3</div>
+                    </div>
+                </div>
+                <div class="contact-buttons">
+                    <button class="contact-action-btn" onclick="window.open('https://vk.com/msapr3')" title="Open VK">
+                        <i class="fas fa-external-link-alt"></i>
+                    </button>
+                    <button class="copy-btn" title="Copy to clipboard">
+                        <i class="fas fa-copy"></i>
+                    </button>
+                </div>
+            </div>
+            <div class="contact-item animate delay-3" data-copy="https://github.com/SaitoDK">
+                <div class="contact-left">
+                    <div class="contact-icon"><i class="fab fa-github"></i></div>
+                    <div>
+                        <div class="contact-label">GitHub</div>
+                        <div class="contact-value">SaitoDK</div>
+                    </div>
+                </div>
+                <div class="contact-buttons">
+                    <button class="contact-action-btn" onclick="window.open('https://github.com/SaitoDK')" title="Open GitHub">
+                        <i class="fas fa-external-link-alt"></i>
+                    </button>
+                    <button class="copy-btn" title="Copy to clipboard">
+                        <i class="fas fa-copy"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-links">
+            <a href="https://t.me/MSAPR3" class="footer-link rainbow" target="_blank">
+                <i class="fab fa-telegram"></i> Telegram
+            </a>
+            <a href="https://vk.com/msapr3" class="footer-link rainbow" target="_blank">
+                <i class="fab fa-vk"></i> VK
+            </a>
+            <a href="https://discord.com/users/username" class="footer-link rainbow" target="_blank">
+                <i class="fab fa-discord"></i> Discord
+            </a>
+            <a href="https://github.com/SaitoDK" class="footer-link rainbow" target="_blank">
+                <i class="fab fa-github"></i> GitHub
+            </a>
+        </div>
+        <div class="copyright">
+            © 2025 SAITO4KA. All rights reserved.
+        </div>
+    </footer>
+
+    <script src="./scripts/script.js"></script>
+</body>
+</html>
